@@ -3,10 +3,10 @@
 
 | Nama           | NRP        | Prodi     |
 | ---            | ---        | ----------|
-|...|...|...|
+|Najwan Sigit Cahya Buana|5025251031|Teknik Informatika|
 
 ### Link Video Demo (Youtube)
-`...`
+`https://youtu.be/EEMPZk91lQE`
 
 #### Tugas 1
 Buatlah 4 bounding box yang mengelilingi masing-masing paprika yang ada pada gambar soal1.png. Penamaan tidak wajib, yang penting warna bounding box sesuai dengan warna yang diberikan.
